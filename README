@@ -1,0 +1,25 @@
+# SENAI Bank — Testes Automatizados (Jest + Supertest)
+
+Este projeto contém a implementação e os testes automatizados da API **SENAI Bank**, garantindo a integridade, confiabilidade e comportamento correto da função de transferência financeira.
+
+A API foi desenvolvida previamente e nosso trabalho foi **validar**, **testar** e **corrigir cenários críticos**, garantindo segurança transacional (ACID) em um sistema bancário.
+
+---
+
+##  Objetivos do Trabalho
+
+- Desenhar cenários de teste (positivos e negativos).
+- Criar testes **unitários** para a função `transfer`.
+- Criar testes **de integração** para a rota `POST /transfer`.
+- Garantir consistência, validação de entradas e respostas corretas da API.
+
+
+
+##  Instalação do Ambiente
+
+Execute na raiz do projeto:
+
+```bash
+npm install
+npm install --save-dev jest supertest
+
